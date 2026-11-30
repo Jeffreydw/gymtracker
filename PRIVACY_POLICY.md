@@ -1,6 +1,6 @@
 # JW Gym Tracker – Privacy Policy
 
-_Last updated: 16 November 2026_
+_Last updated: 30 November 2026_
 
 JW Gym Tracker is made by Jeffrey. This policy explains how the app handles your information.
 
@@ -21,6 +21,20 @@ If you're signed in to iCloud, your workout data is also stored in **your own pr
 - To delete your synced data, delete your sessions in the app, or remove JW Gym Tracker's data in Settings › your name › iCloud › Manage Account Storage.
 
 If you're not signed in to iCloud, your data stays only on your iPhone and is removed when you delete the app.
+
+## Apple Health
+
+With JW Gym Tracker Pro you can choose to connect the app to Apple Health. It's off until you turn it on in the app's Settings, and iOS asks for your permission first.
+
+- **What the app writes:** your finished workouts (as Strength Training, with start and end time) and the body weights you log, if you turn these on.
+- **What the app reads:** your body weight, only when you tap "Import Body Weight from Health", to add it to the app's body weight history.
+- Health data is read and written only on your iPhone, through Apple's HealthKit. It is never sent to the developer or anyone else, never used for advertising or marketing, and never sold.
+- Body weights you import are stored in the app like weights you log yourself (on your iPhone and, if iCloud is on, in your private iCloud database).
+- You can change or remove the app's access at any time in the Health app › Sharing › Apps › JW Gym Tracker, or turn the switches off in the app.
+
+## Widgets
+
+The app's Home Screen and Lock Screen widgets show your streak and next planned workout. To do this, the app shares a small summary with its own widgets on your iPhone. It doesn't leave your device.
 
 ## In-app purchases
 
